@@ -1,0 +1,102 @@
+# HealRev Project — Git Ignore Rules
+
+# ===========================================
+# LARGE DATA FILES (Don't push to GitHub)
+# ===========================================
+data/cms_desynpuf/*.csv
+data/synthea/*.csv
+data/kaggle_noshow/*.csv
+*.zip
+
+# Keep small processed files
+!data/processed_noshow_data.csv
+!data/intervention_list.csv
+
+# ===========================================
+# DATABASE FILES
+# ===========================================
+database/*.db
+database/*.db-journal
+
+# ===========================================
+# PYTHON
+# ===========================================
+_pycache_/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# ===========================================
+# JUPYTER NOTEBOOK
+# ===========================================
+.ipynb_checkpoints
+/.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ===========================================
+# VIRTUAL ENVIRONMENTS
+# ===========================================
+venv/
+env/
+ENV/
+.venv/
+.env
+
+# ===========================================
+# IDE / EDITOR
+# ===========================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# ===========================================
+# OS-SPECIFIC
+# ===========================================
+Thumbs.db
+desktop.ini
+
+# ===========================================
+# LOGS & TEMP
+# ===========================================
+*.log
+*.tmp
+*.bak
+
+# ===========================================
+# CREDENTIALS (NEVER COMMIT!)
+# ===========================================
+*.env
+*.key
+*.pem
+credentials.json
+
+
+# ===========================================
+# LARGE MODEL FILES (>40MB)
+# ===========================================
+models/random_forest.pkl
+
+# ===========================================
+# JUNK FILES
+# ===========================================
+Untitled*.ipynb
+anaconda_projects/
